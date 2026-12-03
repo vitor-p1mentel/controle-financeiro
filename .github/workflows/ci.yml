@@ -54,7 +54,7 @@ jobs:
       - name: Construir a imagem
         run: docker build -t controle-financeiro:ci .
       - name: Escanear com Trivy
-        uses: aquasecurity/trivy-action@38b337fff0a2f984d5be173c99e3f633438167ec # v0.35.0
+        uses: aquasecurity/trivy-action@475ab18123c21804f6ef7a5d0f5c80d7f136cc78 # v0.35.0
         with:
           image-ref: controle-financeiro:ci
           severity: CRITICAL,HIGH
